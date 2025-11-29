@@ -1,0 +1,14 @@
+[submodule "linux"]
+	path = linux
+	url = https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git
+	branch = linux-4.1.y
+	shallow = true
+[submodule "amneziawg-linux-kernel-module"]
+	path = amneziawg-linux-kernel-module
+	url = https://github.com/amnezia-vpn/amneziawg-linux-kernel-module.git
+[submodule "amneziawg-tools"]
+	path = amneziawg-tools
+	url = https://github.com/amnezia-vpn/amneziawg-tools.git
+[submodule "amneziawg-go"]
+	path = amneziawg-go
+	url = https://github.com/amnezia-vpn/amneziawg-go.git
